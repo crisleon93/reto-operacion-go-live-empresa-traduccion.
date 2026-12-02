@@ -1,2 +1,4 @@
-partida/
-informe-*.md
+partida/.env
+partida/.reto/
+partida/respaldos/
+partida/respaldos;R/
